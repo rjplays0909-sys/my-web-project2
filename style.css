@@ -1,0 +1,36 @@
+h1{
+	color:darkred;
+	font-size: 66;
+	text-align: center;
+}
+
+body{
+	background-color:#020218;
+	font-family:monospace;
+}
+
+ul{
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+	position: relative;
+	top: 0;
+	background-color:#020218;
+}
+
+li{
+	float: left;
+}
+
+li a{
+	float: left;
+	text-align: center;
+	padding: 20px;
+	font-size: 20px;
+}
+
+li a:hover{
+	color:seagreen;
+	background-color: purple;
+}
